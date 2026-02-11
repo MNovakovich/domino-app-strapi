@@ -1,0 +1,39 @@
+<svg width="600" height="260" viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Colors -->
+  <!-- Orange: #E86A1C -->
+  <!-- Dark gray: #2F3A40 -->
+
+  <!-- Roof -->
+  <polygon points="40,90 110,50 180,90"
+           fill="#E86A1C"/>
+
+  <!-- House outline -->
+  <rect x="55" y="90" width="110" height="85"
+        fill="none" stroke="#2F3A40" stroke-width="3"/>
+
+  <!-- Minimal furniture lines -->
+  <rect x="65" y="115" width="40" height="25"
+        fill="none" stroke="#2F3A40" stroke-width="2"/>
+  <rect x="110" y="115" width="45" height="50"
+        fill="none" stroke="#2F3A40" stroke-width="2"/>
+
+  <!-- Brand name -->
+  <text x="210" y="130"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="48"
+        font-weight="bold"
+        fill="#E86A1C">
+    DOMINO
+  </text>
+
+  <!-- Slogan -->
+  <text x="210" y="170"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20"
+        fill="#2F3A40"
+        letter-spacing="1">
+    NAMEŠTAJ PO MJERI
+  </text>
+
+</svg>

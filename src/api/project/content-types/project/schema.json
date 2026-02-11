@@ -13,6 +13,25 @@
   "attributes": {
     "naziv": {
       "type": "string"
+    },
+    "klijent": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::client.client",
+      "private": true,
+      "inversedBy": "projekts"
+    },
+    "planiranPocetak": {
+      "type": "date"
+    },
+    "planiranZavrsetak": {
+      "type": "date"
+    },
+    "pocetakRada": {
+      "type": "date"
+    },
+    "zavrsetakRada": {
+      "type": "date"
     }
   }
 }

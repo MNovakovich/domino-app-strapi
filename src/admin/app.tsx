@@ -2,6 +2,15 @@ import type { StrapiApp } from '@strapi/strapi/admin';
 
 export default {
   config: {
+    auth: {
+      logo: './extensions/logo.svg',
+    },
+    menu: {
+      logo: './extensions/logo.svg',
+    },
+    head: {
+      favicon: './extensions/logo.svg',
+    },
     locales: [
       // 'ar',
       // 'fr',
@@ -31,6 +40,7 @@ export default {
       // 'zh',
     ],
   },
+
   bootstrap(app: StrapiApp) {
     console.log(app);
   },
