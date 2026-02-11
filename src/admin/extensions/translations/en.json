@@ -1,0 +1,13 @@
+{
+  "app.components.LeftMenu.navbrand.title": "Domino",
+  "Auth.form.welcome.title": "Dobrodošli",
+  "Auth.form.welcome.subtitle": "Prijavite se da nastavite",
+  "Auth.form.email.label": "Email adresa",
+  "Auth.form.password.label": "Lozinka",
+  "Auth.form.button.login": "Uloguj se",
+  "Auth.form.button.forgot-password": "Zaboravljena lozinka?",
+  "Auth.form.button.reset-password": "Resetuj lozinku",
+  "Auth.form.button.register": "Registruj se",
+  "Auth.form.button.go-to-login": "Idi na prijavu",
+  "Auth.link.forgot-password": "Zaboravljena lozinka?"
+}

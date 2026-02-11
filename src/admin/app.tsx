@@ -1,16 +1,22 @@
 import type { StrapiApp } from '@strapi/strapi/admin';
-
+import en from './extensions/translations/en.json';
+//@ts-ignore
+import Logo from './extensions/img/logo.png';
 export default {
   config: {
     auth: {
-      logo: './extensions/logo.svg',
+      logo: Logo,
     },
     menu: {
-      logo: './extensions/logo.svg',
+      logo: Logo,
     },
     head: {
-      favicon: './extensions/logo.svg',
+      favicon: 'public/logo.svg',
     },
+    translations: {
+      en
+    },
+
     locales: [
       // 'ar',
       // 'fr',
